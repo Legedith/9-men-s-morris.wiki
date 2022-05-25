@@ -3,9 +3,9 @@
 
 ## Part 0: Installation
 * #### Simple Installation 
-      +1.  Go to [Releases](https://github.com/Legedith/9-men-s-morris/releases)
-      +2.  Find the latest release
-      +3.  Download and follow instructions
+1.  Go to [Releases](https://github.com/Legedith/9-men-s-morris/releases)
+      2.  Find the latest release
+      3.  Download and follow instructions
 
 * #### Building from source
       1.  Clone the repo 
