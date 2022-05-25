@@ -2,6 +2,8 @@
 (Summer vacation edition)
 
 ## Part 0: Installation
+* #### Simple Installation 
+ + Go to (Releases)[https://github.com/Legedith/9-men-s-morris/releases]
 
 ## Part 1: Analysis of the game 🕵️‍♀️
 9 Men’s Morris is a classical 2 person game. 
@@ -20,6 +22,3 @@ _P.s. you can even play a variation of tic-tac-toe on the same game board._
 
 
 ## Part 3: Description of classes 🔧🔨
-—--------------------------------------------------
-[YELISETTY SANTOSH SAI DATTA](mailto:21mcmc31@uohyd.ac.in) Add Classes, their variables and methods here with their description.
-—--------------------------------------------------
