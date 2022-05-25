@@ -1,7 +1,7 @@
-Welcome to the 9-men-s-morris wiki!
---------------------------------------
 # 9 Men’s Morris 
-### (Summer vacation edition)
+(Summer vacation edition)
+
+## Part 0: Installation
 
 ## Part 1: Analysis of the game 🕵️‍♀️
 9 Men’s Morris is a classical 2 person game. 
