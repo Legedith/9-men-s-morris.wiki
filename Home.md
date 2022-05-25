@@ -3,7 +3,18 @@
 
 ## Part 0: Installation
 * #### Simple Installation 
- + Go to [Releases](https://github.com/Legedith/9-men-s-morris/releases)
+      1.  Go to [Releases](https://github.com/Legedith/9-men-s-morris/releases)
+      2.  Find the latest release
+      3.  Download and follow instructions
+* #### Building from source
+      1.  Clone the repo 
+              `git clone https://github.com/Legedith/9-men-s-morris.git`
+      2.  cd into the cloned repo
+              `cd 9-men-s-morris`
+      3.  Compile using Javac
+              `javac morris.java`
+      3.  Run the compiled game
+              `java morris`
 
 ## Part 1: Analysis of the game 🕵️‍♀️
 9 Men’s Morris is a classical 2 person game. 
