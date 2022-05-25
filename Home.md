@@ -3,7 +3,7 @@
 
 ## Part 0: Installation
 * #### Simple Installation 
- + Go to (Releases)[https://github.com/Legedith/9-men-s-morris/releases]
+ + Go to [Releases](https://github.com/Legedith/9-men-s-morris/releases)
 
 ## Part 1: Analysis of the game 🕵️‍♀️
 9 Men’s Morris is a classical 2 person game. 
