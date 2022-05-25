@@ -8,13 +8,13 @@
 3.  Download and follow instructions
 
 * ### Building from source
-1.  Clone the repo 
+1.  Clone the repo  
               `git clone https://github.com/Legedith/9-men-s-morris.git`
-2.  cd into the cloned repo
+2.  cd into the cloned repo  
               `cd 9-men-s-morris`
-3.  Compile using Javac
+3.  Compile using Javac  
               `javac morris.java`
-4.  Run the compiled game
+4.  Run the compiled game  
               `java morris`
 
 ## Part 1: Analysis of the game 🕵️‍♀️
